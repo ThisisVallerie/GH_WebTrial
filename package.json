@@ -3,10 +3,11 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "next dev",
+    "dev": "next dev -H ${HOST:-127.0.0.1} -p ${PORT:-5400}",
     "build": "next build",
-    "start": "next start",
-    "lint": "eslint"
+    "start": "next start -H ${HOST:-127.0.0.1} -p ${PORT:-5400}",
+    "lint": "eslint",
+    "typecheck": "next typegen && tsc --noEmit"
   },
   "dependencies": {
     "@base-ui/react": "^1.10.0",
